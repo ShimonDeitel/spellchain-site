@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Spellchain</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            color: #1d1d1d;
+            background-color: #ffffff;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: #000;
+        }
+        h2 {
+            font-size: 20px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #000;
+        }
+        h3 {
+            font-size: 16px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: #1d1d1d;
+        }
+        p, li {
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        a {
+            color: #007aff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .last-updated {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+        .footer {
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e5e5;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="last-updated">Last Updated: June 21, 2026</p>
+
+        <h2>1. Overview</h2>
+        <p>Spellchain ("the App") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and protect information when you use Spellchain on iOS.</p>
+        <p>Spellchain is designed with privacy at its core: the game runs entirely on your device, and syncing is done only through your own iCloud account. We do not operate any backend servers to collect gameplay data, and we do not share your information with third parties.</p>
+
+        <h2>2. Information We Collect</h2>
+        <h3>2.1 Gameplay Data (Stored Locally)</h3>
+        <p>The App stores the following information locally on your device:</p>
+        <ul>
+            <li>Daily puzzle results: date, letter set, words you formed, score, chain multiplier, best word, and word count</li>
+            <li>Streak and lifetime statistics derived from your results</li>
+            <li>Pro entitlement status (verified locally from your StoreKit transactions)</li>
+        </ul>
+        <p>This data is stored using Apple's SwiftData framework and remains on your device unless you explicitly enable iCloud sync.</p>
+
+        <h3>2.2 iCloud Sync (Optional)</h3>
+        <p>If you sign in with your Apple ID, the App can sync your gameplay results to your personal iCloud account using Apple's CloudKit private database. This sync is:</p>
+        <ul>
+            <li>End-to-end encrypted by Apple</li>
+            <li>Stored only in your personal iCloud account (not shared with us)</li>
+            <li>Automatically deleted if you delete the App or sign out</li>
+        </ul>
+        <p>iCloud sync is entirely optional. If you do not sign in, all data remains local to your device.</p>
+
+        <h3>2.3 Sign in with Apple</h3>
+        <p>The App uses Sign in with Apple for two purposes only:</p>
+        <ul>
+            <li><strong>Account identification:</strong> To identify your account for iCloud sync and cross-device continuity</li>
+            <li><strong>Pro entitlement verification:</strong> To verify your one-time Pro purchase via StoreKit</li>
+        </ul>
+        <p>Your Sign in with Apple identifier is not used for tracking, profiling, or any purpose beyond these functions. Apple provides you with a unique anonymized identifier per app, which prevents even us from linking your account across other apps or services.</p>
+
+        <h3>2.4 Crash and Error Logs</h3>
+        <p>The App does not collect crash logs or error telemetry. If you encounter a bug, you can report it directly to us via email (see Contact section below).</p>
+
+        <h3>2.5 No Third-Party SDKs</h3>
+        <p>Spellchain does not integrate any third-party analytics, advertising, or tracking SDKs. There are no ad networks, analytics services, or data brokers involved.</p>
+
+        <h2>3. Data Storage and Security</h2>
+        <p><strong>Local Storage:</strong> Your gameplay data is encrypted by iOS on your device using the Data Protection framework (AES-256).</p>
+        <p><strong>iCloud Storage:</strong> If synced, data is protected by Apple's end-to-end encryption. We do not have access to the encryption keys.</p>
+        <p><strong>Pro Status Verification:</strong> StoreKit transactions are verified locally on your device; no copy is sent to any external server.</p>
+
+        <h2>4. Data Retention</h2>
+        <p><strong>Local Data:</strong> Remains on your device until you delete the App or manually clear your data.</p>
+        <p><strong>iCloud Data:</strong> Persists in your iCloud account as long as you remain signed in. Signing out or deleting the App will delete it from iCloud.</p>
+        <p><strong>Public CloudKit Record:</strong> The App writes a single public record (your user ID) to verify Pro status across devices. Deleting the App removes this record.</p>
+
+        <h2>5. Data Sharing</h2>
+        <p>Spellchain does not share your personal data with anyone. Your results are:</p>
+        <ul>
+            <li>Never sent to any Spellchain server (there are none)</li>
+            <li>Never shared with Apple, except for StoreKit transaction verification</li>
+            <li>Never sold, licensed, or transferred to third parties</li>
+            <li>Only visible to you (and synced only to your own iCloud account if enabled)</li>
+        </ul>
+
+        <h2>6. Children's Privacy</h2>
+        <p>Spellchain is rated 4+ and is designed to be safe for children. The App:</p>
+        <ul>
+            <li>Contains no inappropriate content, ads, or tracking</li>
+            <li>Collects no personal information beyond gameplay results</li>
+            <li>Uses Sign in with Apple for family-account compatibility</li>
+        </ul>
+        <p>We comply with the Children's Online Privacy Protection Act (COPPA). If a parent or guardian believes their child has provided personal information in a way that violates COPPA, please contact us immediately (see Contact section below).</p>
+
+        <h2>7. Your Privacy Rights</h2>
+        <h3>7.1 Access and Deletion (GDPR, CCPA/CPRA)</h3>
+        <p>If you are located in the European Union, California, or another jurisdiction with privacy rights, you have the right to:</p>
+        <ul>
+            <li><strong>Access:</strong> Obtain a copy of all personal data we hold about you</li>
+            <li><strong>Deletion (Right to be Forgotten):</strong> Request deletion of your data</li>
+            <li><strong>Portability:</strong> Request your data in a portable format</li>
+            <li><strong>Objection:</strong> Object to processing (where applicable)</li>
+        </ul>
+        <p>Because Spellchain stores all data locally on your device or in your own iCloud account, you have full control. To exercise these rights:</p>
+        <ul>
+            <li><strong>Delete Local Data:</strong> Uninstall the App from your device, or reset your device</li>
+            <li><strong>Delete iCloud Data:</strong> Sign out of iCloud in the App, or delete the App from iCloud settings</li>
+            <li><strong>Data Export:</strong> Your gameplay results are stored in standard iOS app data; contact us if you need technical assistance exporting</li>
+        </ul>
+        <p>To exercise any privacy right or to request assistance, contact us at <a href="mailto:s0533495227@gmail.com">s0533495227@gmail.com</a>.</p>
+
+        <h3>7.2 California Privacy Rights (CCPA/CPRA)</h3>
+        <p>If you are a California resident, you have the right to know, delete, and opt-out of sale of personal information. Spellchain does not sell personal information. All your data is stored locally or in your own iCloud account.</p>
+
+        <h2>8. Data Controller</h2>
+        <p><strong>Data Controller:</strong> Shimon Deitel</p>
+        <p><strong>Contact Email:</strong> <a href="mailto:s0533495227@gmail.com">s0533495227@gmail.com</a></p>
+
+        <h2>9. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time. If we make material changes, we will notify you by updating the "Last Updated" date at the top of this page and posting a notice in the App. Your continued use of the App after such changes constitutes your acceptance of the updated Privacy Policy.</p>
+
+        <h2>10. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, how we handle your data, or wish to exercise your privacy rights, please contact:</p>
+        <p>
+            <strong>Email:</strong> <a href="mailto:s0533495227@gmail.com">s0533495227@gmail.com</a>
+        </p>
+
+        <div class="footer">
+            <p><strong>Note:</strong> This Privacy Policy is provided as a strong template. We recommend you have a lawyer review it before publishing to ensure compliance with all applicable laws in your jurisdiction.</p>
+        </div>
+    </div>
+</body>
+</html>
